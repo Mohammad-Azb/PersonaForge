@@ -1,0 +1,25 @@
+# Secrets and local environment
+.env
+.streamlit/secrets.toml
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated images and local model weights
+outputs/
+generated_characters/
+models/
+.cache/
+huggingface_cache/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
